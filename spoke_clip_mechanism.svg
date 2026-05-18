@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700">
+  <defs>
+    <style>
+      .title { font: 700 30px Arial, sans-serif; fill: #111827; }
+      .subtitle { font: 400 15px Arial, sans-serif; fill: #4b5563; }
+      .panelTitle { font: 700 22px Arial, sans-serif; fill: #111827; }
+      .label { font: 400 16px Arial, sans-serif; fill: #374151; }
+      .small { font: 400 14px Arial, sans-serif; fill: #4b5563; }
+      .spoke { fill: #5f6670; stroke: #2f343a; stroke-width: 3; }
+      .tpu { fill: #f39a3d; stroke: #c06b12; stroke-width: 4; }
+      .tpuDark { fill: #ea8b25; stroke: #c06b12; stroke-width: 4; }
+      .panel { fill: #ffffff; stroke: #d1d5db; stroke-width: 2; rx: 28; }
+      .dash { stroke: #6b7280; stroke-width: 3; stroke-dasharray: 9 8; fill: none; }
+      .arrow { stroke: #2563eb; stroke-width: 4; fill: none; marker-end: url(#arrowHead); }
+      .callout { stroke: #9ca3af; stroke-width: 2; fill: none; }
+    </style>
+    <marker id="arrowHead" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#2563eb"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="1200" height="700" fill="#f8fafc"/>
+
+  <text x="600" y="52" text-anchor="middle" class="title">TPU spoke cover clip concept</text>
+  <text x="600" y="82" text-anchor="middle" class="subtitle">Cross-section only. The part snaps over the spoke edges and locks with a small rear lip.</text>
+
+  <!-- Panels -->
+  <rect x="70" y="120" width="510" height="520" class="panel"/>
+  <rect x="620" y="120" width="510" height="520" class="panel"/>
+
+  <text x="325" y="158" text-anchor="middle" class="panelTitle">Install</text>
+  <text x="875" y="158" text-anchor="middle" class="panelTitle">Locked on spoke</text>
+
+  <!-- Left panel: open / installing -->
+  <!-- Spoke -->
+  <rect x="205" y="315" width="240" height="92" rx="22" class="spoke"/>
+
+  <!-- TPU shell outer -->
+  <rect x="165" y="255" width="320" height="210" rx="34" class="tpu"/>
+  <!-- Inner cavity -->
+  <rect x="200" y="285" width="250" height="150" rx="20" fill="#ffffff"/>
+  <!-- Opening at the back side -->
+  <rect x="182" y="355" width="286" height="135" fill="#ffffff"/>
+  <!-- Small retention lip that will snap behind the spoke edge -->
+  <path d="M437 405 L472 405 L472 430 L445 430 Q430 430 430 417 Q430 405 437 405 Z" class="tpuDark"/>
+
+  <!-- Flex / install arrows -->
+  <path d="M184 330 C150 315, 145 285, 172 270" class="arrow"/>
+  <path d="M486 330 C520 315, 525 285, 498 270" class="arrow"/>
+  <text x="88" y="282" class="label">squeeze to open</text>
+  <text x="390" y="492" class="label">rear lip snaps behind edge</text>
+
+  <!-- Callout lines -->
+  <path d="M430 449 L430 500" class="callout"/>
+  <text x="250" y="526" class="small">TPU wall: about 1.5 to 2.0 mm</text>
+  <text x="250" y="548" class="small">Opening is slightly smaller than the spoke thickness</text>
+
+  <!-- Right panel: locked -->
+  <rect x="755" y="315" width="240" height="92" rx="22" class="spoke"/>
+
+  <!-- TPU shell outer -->
+  <rect x="715" y="255" width="320" height="210" rx="34" class="tpu"/>
+  <!-- Inner cavity -->
+  <rect x="750" y="285" width="250" height="150" rx="20" fill="#ffffff"/>
+  <!-- Closing the back side -->
+  <rect x="732" y="355" width="286" height="112" fill="#ffffff"/>
+  <!-- Lip engaged behind the spoke edge -->
+  <path d="M947 404 L985 404 L985 428 L960 428 Q943 428 943 416 Q943 404 947 404 Z" class="tpuDark"/>
+
+  <!-- Edge contact marks -->
+  <line x1="750" y1="360" x2="1000" y2="360" class="dash"/>
+  <line x1="750" y1="405" x2="1000" y2="405" class="dash"/>
+  <text x="875" y="496" text-anchor="middle" class="label">inside cavity grips the spoke by flex and friction</text>
+  <text x="875" y="522" text-anchor="middle" class="small">A small barb or lip improves retention without glue</text>
+
+  <!-- Callout to the lip -->
+  <path d="M978 448 L978 500" class="callout"/>
+  <text x="742" y="550" class="small">The part is best printed as a split TPU sleeve, not a rigid plug.</text>
+
+  <!-- Bottom note -->
+  <text x="600" y="662" text-anchor="middle" class="subtitle">If the spoke is not removable, the cover must flex over the outer edges. A simple slide-on tube will not work.</text>
+</svg>
